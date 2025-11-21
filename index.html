@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Affordable Pricing Plans | Basic, Pro & Premium</title>
+
+    <!-- SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Choose from our Basic, Pro, and Premium pricing plans. Affordable monthly subscriptions with storage, support, and powerful features for individuals and businesses."
+    />
+    <meta
+      name="keywords"
+      content="pricing plans, subscription, basic plan, pro plan, premium plan, affordable hosting, SaaS pricing"
+    />
+    <meta name="author" content="Your Company Name" />
+
+    <!-- Open Graph for Social Media -->
+    <meta
+      property="og:title"
+      content="Affordable Pricing Plans | Basic, Pro & Premium"
+    />
+    <meta
+      property="og:description"
+      content="Compare Basic, Pro, and Premium plans. Find the perfect subscription for your needs."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://example.com/pricing-preview.jpg"
+    />
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f9;
+        margin: 0;
+        padding: 40px;
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+
+      .pricing-card {
+        max-width: 300px;
+        width: 100%;
+        background: #fff;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        padding: 20px;
+        border-radius: 10px;
+        text-align: left;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .pricing-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .pricing-title {
+        font-size: 22px;
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+
+      .pricing-price {
+        font-size: 18px;
+        color: green;
+        margin-bottom: 15px;
+      }
+
+      .pricing-features {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 15px;
+      }
+
+      .pricing-features li {
+        padding: 6px 0;
+        border-bottom: 1px solid #eee;
+        font-size: 14px;
+      }
+
+      .pricing-btn {
+        background: blue;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        width: 100%;
+        font-size: 14px;
+        font-weight: bold;
+      }
+
+      .pricing-btn:hover {
+        background: darkblue;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Our Pricing Plans</h1>
+      <section
+        class="pricing-card"
+        itemscope
+        itemtype="https://schema.org/Offer"
+      >
+        <h2 class="pricing-title" itemprop="name">Basic Plan</h2>
+        <p class="pricing-price">
+          <span itemprop="priceCurrency" content="USD">$</span
+          ><span itemprop="price">9.99</span> / month
+        </p>
+        <ul class="pricing-features" itemprop="description">
+          <li>1 GB Storage</li>
+          <li>Basic Support</li>
+          <li>All Core Features</li>
+        </ul>
+        <button
+          class="pricing-btn"
+          aria-label="Start trial with Basic Plan"
+          itemprop="url"
+        >
+          Start Trial
+        </button>
+      </section>
+
+      <section
+        class="pricing-card"
+        itemscope
+        itemtype="https://schema.org/Offer"
+      >
+        <h2 class="pricing-title" itemprop="name">Pro Plan</h2>
+        <p class="pricing-price">
+          <span itemprop="priceCurrency" content="USD">$</span
+          ><span itemprop="price">19.99</span> / month
+        </p>
+        <ul class="pricing-features" itemprop="description">
+          <li>10 GB Storage</li>
+          <li>Priority Support</li>
+          <li>Advanced Features</li>
+        </ul>
+        <button
+          class="pricing-btn"
+          aria-label="Start trial with Pro Plan"
+          itemprop="url"
+        >
+          Start Trial
+        </button>
+      </section>
+
+      <section
+        class="pricing-card"
+        itemscope
+        itemtype="https://schema.org/Offer"
+      >
+        <h2 class="pricing-title" itemprop="name">Premium Plan</h2>
+        <p class="pricing-price">
+          <span itemprop="priceCurrency" content="USD">$</span
+          ><span itemprop="price">29.99</span> / month
+        </p>
+        <ul class="pricing-features" itemprop="description">
+          <li>50 GB Storage</li>
+          <li>24/7 Support</li>
+          <li>All Features</li>
+        </ul>
+        <button
+          class="pricing-btn"
+          aria-label="Start trial with Premium Plan"
+          itemprop="url"
+        >
+          Start Trial
+        </button>
+      </section>
+    </main>
+  </body>
+</html>
